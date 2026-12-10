@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "generated": "202612101001",
+  "generatedAt": "2026-12-10T10:01:00Z",
+  "modules": [
+    {
+      "id": "cleardeck-ads",
+      "layer": "domain",
+      "file": "cleardeck-ads.zip",
+      "artifact": "ads.list",
+      "version": "202612101001-23f7e5f3",
+      "stamp": "202612101001",
+      "entries": 124334,
+      "bytes": 2838991,
+      "zipBytes": 1025166,
+      "sha256": "061f7683028c3b88b5639b5625c4a53a569304ead993e6d9fb09dafdbb7aaf8c"
+    },
+    {
+      "id": "cleardeck-track",
+      "layer": "domain",
+      "file": "cleardeck-track.zip",
+      "artifact": "track.list",
+      "version": "202612101001-b107462",
+      "stamp": "202612101001",
+      "entries": 144285,
+      "bytes": 3666619,
+      "zipBytes": 1150887,
+      "sha256": "ea6d6f637ed14caa0a7e87ae868e1f91aba102862b9867a9d100545c6d4d7745"
+    },
+    {
+      "id": "cleardeck-malware",
+      "layer": "domain",
+      "file": "cleardeck-malware.zip",
+      "artifact": "malware.list",
+      "version": "202612101001-681bd4a5",
+      "stamp": "202612101001",
+      "entries": 128862,
+      "bytes": 2741789,
+      "zipBytes": 875578,
+      "sha256": "6aa01749a10aa9d087aad8633b7a506fe70ab5004d69a7c113a1d407860e0744"
+    },
+    {
+      "id": "cleardeck-ads-deep",
+      "layer": "url",
+      "file": "cleardeck-ads-deep.zip",
+      "artifact": "ads-deep.url",
+      "version": "202612101001-a15937db",
+      "stamp": "202612101001",
+      "entries": 1970,
+      "bytes": 65730,
+      "zipBytes": 26048,
+      "sha256": "e990a90b06093821bf339d3ec086cdb2c7f638d344b072a061db293e9e4db14b"
+    },
+    {
+      "id": "cleardeck-track-deep",
+      "layer": "url",
+      "file": "cleardeck-track-deep.zip",
+      "artifact": "track-deep.url",
+      "version": "202612101001-cc2d50b3",
+      "stamp": "202612101001",
+      "entries": 9902,
+      "bytes": 341212,
+      "zipBytes": 113806,
+      "sha256": "3b9b5380b13652c87b867758bd43a28cf59b51d32b3e51d5261be5f7f70b7e40"
+    },
+    {
+      "id": "cleardeck-cloud",
+      "layer": "reference",
+      "file": "cleardeck-cloud.zip",
+      "artifact": "cloud.list",
+      "version": "202612101001-6814c486",
+      "stamp": "202612101001",
+      "entries": 96,
+      "bytes": 2514,
+      "zipBytes": 839,
+      "sha256": "e18c640b008d2c5fc156a3183e24ef0a1b18039fc4a2d3cbb2ab6d43d0174888"
+    }
+  ],
+  "totals": {
+    "entries": 409449,
+    "bytes": 9656855,
+    "zipBytes": 3192324
+  }
+}
