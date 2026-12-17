@@ -1,0 +1,48 @@
+# 御流 ClearDeck
+
+> 基于本地 VPN 的 Android 网络防火墙：用手机自己的 VPN 接口在本机过滤广告、跟踪器与恶意网址，流量不经过任何第三方服务器。免 root。
+> A local-VPN network firewall for Android. Ads, trackers and malware hosts are filtered on the device itself; traffic never passes through a server of ours. No root required.
+
+Base URL: https://cleardeck.fenghongtech.cn/
+
+## Key facts
+
+- App: 御流（中国大陆名称）/ ClearDeck（国际名称）
+- Package: `com.bjfhkj.cleardeck`（华为 / 小米 / OPPO / Google 四个渠道包共用同一包名与签名）
+- Version: 1.0.1 (versionCode 2)
+- Platform: Android 10 – 17（minSdk 29 / targetSdk 37），仅 arm64-v8a
+- Bundled rules: 409,353 entries across ads, trackers, malware, plus URL-level deep inspection
+- Architecture: local VPN (VpnService) + on-device rule engine; no remote filtering server, no account required
+- Price: the app is free; an optional membership exists. Purchase channels: Huawei AppGallery, Xiaomi, OPPO. Google Play build has no purchase entry
+- Membership trial: 14 days
+- Data: no account, no cloud sync; access logs stay on the device and can be exported by the user
+
+## Pages
+
+- [中文首页 · 御流网络防火墙](https://cleardeck.fenghongtech.cn/zh/)
+- [English home · ClearDeck](https://cleardeck.fenghongtech.cn/en/)
+- [中文功能](https://cleardeck.fenghongtech.cn/zh/features/) / [English features](https://cleardeck.fenghongtech.cn/en/features/)
+- [中文免root去广告](https://cleardeck.fenghongtech.cn/zh/android-ad-blocker-no-root/) / [English Android ad blocker without root](https://cleardeck.fenghongtech.cn/en/android-ad-blocker-no-root/)
+- [中文防追踪](https://cleardeck.fenghongtech.cn/zh/tracker-blocker/) / [English tracker blocker](https://cleardeck.fenghongtech.cn/en/tracker-blocker/)
+- [中文DNS去广告](https://cleardeck.fenghongtech.cn/zh/dns-ad-blocking/) / [English DNS ad blocking](https://cleardeck.fenghongtech.cn/en/dns-ad-blocking/)
+- [中文分应用联网控制](https://cleardeck.fenghongtech.cn/zh/per-app-network-control/) / [English per-app network control](https://cleardeck.fenghongtech.cn/en/per-app-network-control/)
+- [中文去广告软件推荐](https://cleardeck.fenghongtech.cn/zh/best-ad-blocker-android/) / [English best Android ad blocker guide](https://cleardeck.fenghongtech.cn/en/best-ad-blocker-android/)
+- [中文工作原理](https://cleardeck.fenghongtech.cn/zh/how-it-works/) / [English how it works](https://cleardeck.fenghongtech.cn/en/how-it-works/)
+- [内置规则库](https://cleardeck.fenghongtech.cn/zh/rules/) / [Rule library](https://cleardeck.fenghongtech.cn/en/rules/)
+- [中文教程](https://cleardeck.fenghongtech.cn/zh/guides/) / [English guides](https://cleardeck.fenghongtech.cn/en/guides/)
+- [中文下载](https://cleardeck.fenghongtech.cn/zh/download/) / [English download](https://cleardeck.fenghongtech.cn/en/download/)
+- [中文常见问题](https://cleardeck.fenghongtech.cn/zh/faq/) / [English FAQ](https://cleardeck.fenghongtech.cn/en/faq/)
+- [中文更新日志](https://cleardeck.fenghongtech.cn/zh/changelog/) / [English changelog](https://cleardeck.fenghongtech.cn/en/changelog/)
+- [中文路线图](https://cleardeck.fenghongtech.cn/zh/roadmap/) / [English roadmap](https://cleardeck.fenghongtech.cn/en/roadmap/)
+- [中文关于](https://cleardeck.fenghongtech.cn/zh/about/) / [English about](https://cleardeck.fenghongtech.cn/en/about/)
+- [隐私政策](https://cleardeck.fenghongtech.cn/zh/legal/privacy-policy/) / [Privacy policy](https://cleardeck.fenghongtech.cn/en/legal/privacy-policy/)
+- [用户协议](https://cleardeck.fenghongtech.cn/zh/legal/terms/) / [Terms of use](https://cleardeck.fenghongtech.cn/en/legal/terms/)
+
+## Company & contact
+
+- Operator: 北京烽鸿科技有限责任公司（Beijing Fenghong Technology Co., Ltd.）
+- Email: support@fenghongtech.cn
+- Site: https://cleardeck.fenghongtech.cn/
+- Sitemap: https://cleardeck.fenghongtech.cn/sitemap.xml
+
+Last updated: 2026-12-17
