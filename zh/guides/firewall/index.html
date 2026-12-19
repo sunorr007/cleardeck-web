@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="zh-Hans" data-crt="off"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>用应用防火墙按应用断网 · 御流 ClearDeck</title><meta name="description" content="御流底部的「防火墙」标签能把单个应用的网络整个切断：怎么开关、共享网络组件的应用为什么共用一个开关，以及它和访问记录怎么联动。"><meta name="keywords" content="御流 应用防火墙, 安卓 应用 断网, 禁止应用联网, 防火牆 应用 开关"><link rel="canonical" href="https://cleardeck.fenghongtech.cn/zh/guides/firewall/"><link rel="alternate" hreflang="en" href="https://cleardeck.fenghongtech.cn/en/guides/firewall/"><link rel="alternate" hreflang="zh-Hans" href="https://cleardeck.fenghongtech.cn/zh/guides/firewall/"><link rel="alternate" hreflang="x-default" href="https://cleardeck.fenghongtech.cn/en/guides/firewall/"><meta name="robots" content="index, follow, max-image-preview:large"><!-- 搜索引擎验证：串值在 site.config.mjs 的 seoVerification，空则不渲染 --><meta name="baidu-site-verification" content="codeva-wRIan02X9D"><!-- Open Graph --><meta property="og:type" content="article"><meta property="og:site_name" content="ClearDeck"><meta property="og:title" content="用应用防火墙按应用断网 · 御流 ClearDeck"><meta property="og:description" content="御流底部的「防火墙」标签能把单个应用的网络整个切断：怎么开关、共享网络组件的应用为什么共用一个开关，以及它和访问记录怎么联动。"><meta property="og:url" content="https://cleardeck.fenghongtech.cn/zh/guides/firewall/"><meta property="og:image" content="https://cleardeck.fenghongtech.cn/og/zh/guides-firewall.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ClearDeck — 用应用防火墙按应用断网"><meta property="og:locale" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="article:modified_time" content="2026-12-18"><!-- Twitter --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="用应用防火墙按应用断网 · 御流 ClearDeck"><meta name="twitter:description" content="御流底部的「防火墙」标签能把单个应用的网络整个切断：怎么开关、共享网络组件的应用为什么共用一个开关，以及它和访问记录怎么联动。"><meta name="twitter:image" content="https://cleardeck.fenghongtech.cn/og/zh/guides-firewall.png"><!-- 图标：深色底 + 磷光绿盾牌，与 App 图标同一形状 --><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#040705"><meta name="color-scheme" content="dark"><link rel="alternate" type="application/rss+xml" title="ClearDeck guides" href="/zh/guides/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"用应用防火墙按应用断网","description":"御流底部的「防火墙」标签能把单个应用的网络整个切断：怎么开关、共享网络组件的应用为什么共用一个开关，以及它和访问记录怎么联动。","url":"https://cleardeck.fenghongtech.cn/zh/guides/firewall/","inLanguage":"zh-Hans","dateModified":"2026-12-18","author":{"@id":"https://cleardeck.fenghongtech.cn/#organization"},"publisher":{"@id":"https://cleardeck.fenghongtech.cn/#organization"},"about":{"@type":"SoftwareApplication","name":"ClearDeck"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"教程","item":"https://cleardeck.fenghongtech.cn/zh/guides/"},{"@type":"ListItem","position":2,"name":"用应用防火墙按应用断网","item":"https://cleardeck.fenghongtech.cn/zh/guides/firewall/"}]}</script><style>.gd__head[data-astro-cid-oie4ccay]{margin-bottom:2rem}.gd__head[data-astro-cid-oie4ccay] h1[data-astro-cid-oie4ccay]{margin-bottom:.75rem}.gd__related[data-astro-cid-oie4ccay]{border-top:var(--border);margin-top:2.5rem;padding-top:1.5rem}.gd__related[data-astro-cid-oie4ccay] h2[data-astro-cid-oie4ccay]{text-transform:uppercase;letter-spacing:.06em;color:var(--g-500);border:0;margin-bottom:.8rem;padding:0;font-size:1rem}.gd__related[data-astro-cid-oie4ccay] ul[data-astro-cid-oie4ccay]{gap:.5rem;padding:0;list-style:none;display:grid}.gd__related[data-astro-cid-oie4ccay] li[data-astro-cid-oie4ccay]::marker,.gd__related[data-astro-cid-oie4ccay] li[data-astro-cid-oie4ccay]{color:inherit}.gd__related[data-astro-cid-oie4ccay] a[data-astro-cid-oie4ccay]{font-size:.95rem}.gd__lang[data-astro-cid-oie4ccay]{margin-top:1.5rem}
+</style><link rel="stylesheet" href="/_astro/seo.B-S7Ddct.css"><style>.crumbs[data-astro-cid-vx4iavld]{padding-block:1.1rem 0}.crumbs[data-astro-cid-vx4iavld] ol[data-astro-cid-vx4iavld]{font-family:var(--font-mono);flex-wrap:wrap;align-items:center;gap:.4rem;margin:0;padding:0;font-size:.76rem;list-style:none;display:flex}.crumbs[data-astro-cid-vx4iavld] li[data-astro-cid-vx4iavld]+li[data-astro-cid-vx4iavld]:before{content:"/";color:var(--text-faint);margin-right:.4rem}.crumbs[data-astro-cid-vx4iavld] a[data-astro-cid-vx4iavld]{color:var(--text-dim)}.crumbs[data-astro-cid-vx4iavld] a[data-astro-cid-vx4iavld]:hover,.crumbs[data-astro-cid-vx4iavld] span[data-astro-cid-vx4iavld][aria-current]{color:var(--g-300)}
+.doc[data-astro-cid-ptuyl3tj]{grid-template-columns:minmax(0,1fr);align-items:start;gap:clamp(1.5rem,1rem + 3vw,3rem);padding-block:1.5rem 2rem;display:grid}@media (width>=62rem){.doc[data-astro-cid-ptuyl3tj]{grid-template-columns:15rem minmax(0,1fr)}.doc__aside[data-astro-cid-ptuyl3tj]{position:sticky;top:5rem}}.doc__body[data-astro-cid-ptuyl3tj]{max-width:46rem}.facts[data-astro-cid-ptuyl3tj]{flex-wrap:wrap;gap:.4rem;margin:0 0 1.5rem;padding:0;list-style:none;display:flex}.toc[data-astro-cid-ptuyl3tj]{border-left:var(--border);padding-left:.9rem}.toc__title[data-astro-cid-ptuyl3tj]{text-transform:uppercase;letter-spacing:.08em;color:var(--g-500);margin-bottom:.6rem;font-size:.7rem}.toc[data-astro-cid-ptuyl3tj] ol[data-astro-cid-ptuyl3tj]{gap:.3rem;margin:0;padding:0;list-style:none;display:grid}.toc[data-astro-cid-ptuyl3tj] a[data-astro-cid-ptuyl3tj]{color:var(--text-dim);font-size:.82rem;line-height:1.45;display:block}.toc[data-astro-cid-ptuyl3tj] a[data-astro-cid-ptuyl3tj]:hover{color:var(--g-300)}.toc__sub[data-astro-cid-ptuyl3tj]{padding-left:.75rem}.toc__sub[data-astro-cid-ptuyl3tj] a[data-astro-cid-ptuyl3tj]{color:var(--text-faint);font-size:.78rem}.pn[data-astro-cid-ptuyl3tj]{border-top:var(--border);grid-template-columns:1fr 1fr;gap:.75rem;margin-top:2.5rem;padding-top:1.5rem;display:grid}@media (width<=40rem){.pn[data-astro-cid-ptuyl3tj]{grid-template-columns:1fr}}.pn__item[data-astro-cid-ptuyl3tj]{border:var(--border);border-radius:var(--radius-lg);background:var(--bg-1);gap:.25rem;padding:.8rem 1rem;text-decoration:none;display:grid}.pn__item[data-astro-cid-ptuyl3tj]:hover{border-color:var(--g-700);text-decoration:none}.pn__item--next[data-astro-cid-ptuyl3tj]{text-align:right}.pn__dir[data-astro-cid-ptuyl3tj]{color:var(--g-500);font-size:.72rem}.pn__title[data-astro-cid-ptuyl3tj]{color:var(--text-strong);font-size:.9rem;font-family:var(--font-mono)}.doc__back[data-astro-cid-ptuyl3tj]{margin-top:1.5rem}.doc__back[data-astro-cid-ptuyl3tj] a[data-astro-cid-ptuyl3tj]{font-size:.875rem}
+</style></head> <body> <a class="skip-link" href="#main">跳到正文</a> <div class="vignette" aria-hidden="true"></div> <div class="crt-overlay" aria-hidden="true"></div> <script>
+  (function () {
+    try {
+      var stored = localStorage.getItem('cd-crt');
+      if (stored === 'on') {
+        document.documentElement.setAttribute('data-crt', 'on');
+      }
+    } catch (e) {
+      /* 隐私模式下 localStorage 可能被禁，忽略即可 */
+    }
+  })();
+</script> <header class="hdr" data-astro-cid-nen7h5rs> <div class="wrap hdr__inner" data-astro-cid-nen7h5rs> <a class="brand" href="/zh/" aria-label="ClearDeck" data-astro-cid-nen7h5rs> <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false" data-astro-cid-nen7h5rs> <rect width="32" height="32" rx="7" fill="#071009" data-astro-cid-nen7h5rs></rect> <rect x="0.5" y="0.5" width="31" height="31" rx="6.5" fill="none" stroke="#0b4a20" stroke-width="1" data-astro-cid-nen7h5rs></rect> <g transform="translate(4 4)" data-astro-cid-nen7h5rs> <path fill="#10d94f" d="M12,2L4,5.5V11c0,5 3.4,9.4 8,10.5c4.6,-1.1 8,-5.5 8,-10.5V5.5L12,2zM10.5,14.59l-2.83,-2.83l1.41,-1.41l1.41,1.41l3.54,-3.54l1.41,1.41L10.5,14.59z" data-astro-cid-nen7h5rs></path> </g> </svg> <span class="brand__name" data-astro-cid-nen7h5rs>ClearDeck</span> <span class="brand__zh" data-astro-cid-nen7h5rs>御流</span> </a> <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开菜单" data-astro-cid-nen7h5rs> <label class="nav-burger" for="nav-toggle" aria-hidden="true" data-astro-cid-nen7h5rs> <span data-astro-cid-nen7h5rs></span> </label> <nav class="nav" aria-label="Main" data-astro-cid-nen7h5rs> <ul class="nav__list" data-astro-cid-nen7h5rs> <li data-astro-cid-nen7h5rs> <a href="/zh/features/" data-astro-cid-nen7h5rs> 功能 </a> </li><li data-astro-cid-nen7h5rs> <a href="/zh/how-it-works/" data-astro-cid-nen7h5rs> 工作原理 </a> </li><li data-astro-cid-nen7h5rs> <a href="/zh/trust/" data-astro-cid-nen7h5rs> 隐私与信任 </a> </li><li data-astro-cid-nen7h5rs> <a href="/zh/rules/" data-astro-cid-nen7h5rs> 内置规则 </a> </li><li data-astro-cid-nen7h5rs> <a href="/zh/guides/" data-astro-cid-nen7h5rs> 教程 </a> </li><li data-astro-cid-nen7h5rs> <a href="/zh/download/" data-astro-cid-nen7h5rs> 获取 </a> </li> </ul> <div class="nav__extras" data-astro-cid-nen7h5rs> <a class="nav__more" href="/zh/faq/" data-astro-cid-nen7h5rs>常见问题</a> <a class="nav__more" href="/zh/roadmap/" data-astro-cid-nen7h5rs>路线图</a> <div class="lang" data-astro-cid-l4evwy7q> <span class="lang__icon" aria-hidden="true" data-astro-cid-l4evwy7q>⌘</span> <a href="/en/guides/firewall/" hreflang="en" lang="en" title="ClearDeck — English" data-astro-cid-l4evwy7q> English </a> </div> </div> </nav> </div> </header> <script>
+  // 滚动一点才给导航加底色。不做防抖：只是一次 class 切换。
+  (function () {
+    var hdr = document.querySelector('.hdr');
+    if (!hdr) return;
+
+    function sync() {
+      hdr.classList.toggle('is-scrolled', window.scrollY > 8);
+    }
+
+    sync();
+    window.addEventListener('scroll', sync, { passive: true });
+  })();
+</script> <main id="main">   <div class="wrap" data-astro-cid-ptuyl3tj> <nav class="crumbs" aria-label="面包屑" data-astro-cid-vx4iavld> <ol data-astro-cid-vx4iavld> <li data-astro-cid-vx4iavld> <a href="/zh/" data-astro-cid-vx4iavld>首页</a> </li><li data-astro-cid-vx4iavld> <a href="/zh/guides/" data-astro-cid-vx4iavld>教程</a> </li><li data-astro-cid-vx4iavld> <span aria-current="page" data-astro-cid-vx4iavld>用应用防火墙按应用断网</span> </li> </ol> </nav> <div class="doc" data-astro-cid-ptuyl3tj> <aside class="doc__aside" aria-label="本页目录" data-astro-cid-ptuyl3tj> <nav class="toc" data-astro-cid-ptuyl3tj> <p class="toc__title mono" data-astro-cid-ptuyl3tj>本页目录</p> <ol data-astro-cid-ptuyl3tj> <li class data-astro-cid-ptuyl3tj> <a href="#它和规则名单有什么不同" data-astro-cid-ptuyl3tj>它和规则名单有什么不同</a> </li><li class data-astro-cid-ptuyl3tj> <a href="#打开它" data-astro-cid-ptuyl3tj>打开它</a> </li><li class data-astro-cid-ptuyl3tj> <a href="#为什么有些应用共用一个开关" data-astro-cid-ptuyl3tj>为什么有些应用共用一个开关</a> </li><li class data-astro-cid-ptuyl3tj> <a href="#和访问记录怎么联动" data-astro-cid-ptuyl3tj>和访问记录怎么联动</a> </li><li class data-astro-cid-ptuyl3tj> <a href="#应用被卸载之后" data-astro-cid-ptuyl3tj>应用被卸载之后</a> </li><li class data-astro-cid-ptuyl3tj> <a href="#接下来" data-astro-cid-ptuyl3tj>接下来</a> </li> </ol> </nav> </aside> <article class="doc__body prose" data-astro-cid-ptuyl3tj> <ul class="facts" data-astro-cid-ptuyl3tj> <li class="tag tag--dim mono" data-astro-cid-ptuyl3tj>入门</li><li class="tag tag--dim mono" data-astro-cid-ptuyl3tj>5 分钟阅读</li><li class="tag tag--dim mono" data-astro-cid-ptuyl3tj>更新于 2026-12-18</li> </ul>  <header class="gd__head" data-astro-cid-oie4ccay> <h1 data-astro-cid-oie4ccay>用应用防火墙按应用断网</h1> <p class="lede" data-astro-cid-oie4ccay>御流底部的「防火墙」标签能把单个应用的网络整个切断：怎么开关、共享网络组件的应用为什么共用一个开关，以及它和访问记录怎么联动。</p> </header> <p>御流有两套不同的「不让它联网」：一套是规则名单，按域名拦掉具体的网站；另一套是
+<strong>应用防火墙</strong>，直接把一个应用的网络整个切断 —— 只要它还想联网，Wi‑Fi 和移动数据
+都不通，而其他应用照常工作。</p>
+<p>这一页讲怎么用，以及几个容易误会的地方。</p>
+<h2 id="它和规则名单有什么不同">它和规则名单有什么不同</h2>
+<ul>
+<li><strong>规则名单</strong>决定哪些网站被拦：连接指向的域名命中名单，这条连接就被拒绝，其他
+域名照常放行。</li>
+<li><strong>应用防火墙</strong>决定哪个应用能联网：打开某个应用的开关后，这个应用无法访问网络，
+跟它想连哪个域名无关。</li>
+</ul>
+<p>前者适合拦广告和跟踪器，后者适合管住一个你不想让它联网的应用。两者可以同时用。</p>
+<h2 id="打开它">打开它</h2>
+<ol>
+<li>打开底部的<strong>防火墙</strong>标签。</li>
+<li>打开<strong>应用防火墙</strong>的总开关。它默认关闭；关闭时不会断网任何应用，已选中的名单
+会保留。</li>
+<li>在列表里找到要断网的应用，打开它右侧的开关。</li>
+</ol>
+<p>列表把<strong>用户应用</strong>和<strong>系统应用</strong>分开列出，顶部可以按应用名或包名搜索；打开
+<strong>仅看已断网</strong>只留下已断网的应用。应用行的下方会显示<strong>最后访问</strong>时间，没有访问
+记录的显示<strong>无访问记录</strong>。</p>
+<aside class="note"> <span class="note__label">防护没开时</span> <p>防护尚未开启时，断网设置会在开启防护后生效，页面上会直接说明这一点。</p> </aside>
+<h2 id="为什么有些应用共用一个开关">为什么有些应用共用一个开关</h2>
+<p>有些应用在系统里通过同一个网络组件访问网络。Android 按组件控制网络，关掉它之后
+这些应用会一起断网 —— 所以它们共用一个开关，而不是各给一个会互相矛盾的开关。</p>
+<p>列表里会把它们合成一张卡，并直接解释共用的原因；卡上也会说明还有多少个应用在使用
+同一个网络组件。</p>
+<h2 id="和访问记录怎么联动">和访问记录怎么联动</h2>
+<ul>
+<li><strong>应用详情</strong>：被断网的应用，详情页会出现<strong>已被应用防火墙断网</strong>卡片，提示在应用
+防火墙里关掉这项设置之前，这个应用无法访问网络；点<strong>去防火墙关闭</strong>可以跳回
+防火墙并定位到这个应用。</li>
+<li><strong>访问记录</strong>：被防火墙拦下的记录会带有<strong>防火墙</strong>标记；拦截构成里也会单独出现
+<strong>应用防火墙</strong>这一类。</li>
+<li><strong>从防火墙点进应用</strong>：点防火墙列表里的某个应用，会打开它的详情页，方便核对这个
+应用最近访问了什么。</li>
+</ul>
+<h2 id="应用被卸载之后">应用被卸载之后</h2>
+<p>断网的应用如果被卸载，设置会保留；重新安装后会自动恢复断网。列表里会标出该应用
+未安装。</p>
+<h2 id="接下来">接下来</h2>
+<ul>
+<li><a href="/zh/guides/apps/">按应用查看与管控</a> —— 每个应用访问过什么，以及怎样把一条记录
+变成一条规则</li>
+<li><a href="/zh/guides/modules/">规则名单：五个内置模块与自己的名单</a> —— 按域名拦截与自定义
+规则</li>
+<li><a href="/zh/guides/export/">把访问记录导出成 CSV</a> —— 把核对到的记录导出留存</li>
+</ul> <section class="gd__related" data-astro-cid-oie4ccay> <h2 data-astro-cid-oie4ccay>相关教程</h2> <ul data-astro-cid-oie4ccay> <li data-astro-cid-oie4ccay> <a href="/zh/guides/apps/" data-astro-cid-oie4ccay>按应用查看与管控</a> </li><li data-astro-cid-oie4ccay> <a href="/zh/guides/protection/" data-astro-cid-oie4ccay>让防护稳定运行</a> </li><li data-astro-cid-oie4ccay> <a href="/zh/guides/export/" data-astro-cid-oie4ccay>把访问记录导出成 CSV</a> </li> </ul> </section><p class="gd__lang small muted" data-astro-cid-oie4ccay> 本教程同时提供  <a href="/en/guides/firewall/" hreflang="en" data-astro-cid-oie4ccay> English </a> </p> </article> </div> <nav class="pn" aria-label="上一篇 / 下一篇" data-astro-cid-ptuyl3tj> <a class="pn__item pn__item--prev" href="/zh/guides/troubleshooting/" rel="prev" data-astro-cid-ptuyl3tj> <span class="pn__dir mono" data-astro-cid-ptuyl3tj>← 上一篇</span> <span class="pn__title" data-astro-cid-ptuyl3tj>防护启动不了怎么办</span> </a> <a class="pn__item pn__item--next" href="/zh/guides/night-stats/" rel="next" data-astro-cid-ptuyl3tj> <span class="pn__dir mono" data-astro-cid-ptuyl3tj>下一篇 →</span> <span class="pn__title" data-astro-cid-ptuyl3tj>看清夜间谁在联网：夜间统计</span> </a> </nav> <p class="doc__back" data-astro-cid-ptuyl3tj> <a href="/zh/guides/" data-astro-cid-ptuyl3tj>← 全部教程</a> </p> </div>  </main> <footer class="ftr" data-astro-cid-jo6i4kqk> <div class="wrap" data-astro-cid-jo6i4kqk> <div class="ftr__top" data-astro-cid-jo6i4kqk> <div class="ftr__brand" data-astro-cid-jo6i4kqk> <p class="ftr__name" data-astro-cid-jo6i4kqk>ClearDeck<span class="ftr__zh" data-astro-cid-jo6i4kqk>御流</span></p> <p class="small muted ftr__tagline" data-astro-cid-jo6i4kqk>在 Android 上拦截广告与跟踪</p> <p class="small ftr__status" data-astro-cid-jo6i4kqk> <span class="tag tag--dim" data-astro-cid-jo6i4kqk>已发布</span> </p> </div> <div class="ftr__cols" data-astro-cid-jo6i4kqk> <nav class="ftr__col" aria-label="产品" data-astro-cid-jo6i4kqk> <h2 class="ftr__coltitle" data-astro-cid-jo6i4kqk>产品</h2> <ul data-astro-cid-jo6i4kqk> <li data-astro-cid-jo6i4kqk> <a href="/zh/features/" data-astro-cid-jo6i4kqk>功能</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/how-it-works/" data-astro-cid-jo6i4kqk>工作原理</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/rules/" data-astro-cid-jo6i4kqk>内置规则</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/download/" data-astro-cid-jo6i4kqk>获取</a> </li> </ul> </nav><nav class="ftr__col" aria-label="了解" data-astro-cid-jo6i4kqk> <h2 class="ftr__coltitle" data-astro-cid-jo6i4kqk>了解</h2> <ul data-astro-cid-jo6i4kqk> <li data-astro-cid-jo6i4kqk> <a href="/zh/guides/" data-astro-cid-jo6i4kqk>教程</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/faq/" data-astro-cid-jo6i4kqk>常见问题</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/changelog/" data-astro-cid-jo6i4kqk>更新日志</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/roadmap/" data-astro-cid-jo6i4kqk>路线图</a> </li> </ul> </nav><nav class="ftr__col" aria-label="常见需求" data-astro-cid-jo6i4kqk> <h2 class="ftr__coltitle" data-astro-cid-jo6i4kqk>常见需求</h2> <ul data-astro-cid-jo6i4kqk> <li data-astro-cid-jo6i4kqk> <a href="/zh/android-ad-blocker-no-root/" data-astro-cid-jo6i4kqk>安卓免root去广告</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/tracker-blocker/" data-astro-cid-jo6i4kqk>防追踪与屏蔽追踪器</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/dns-ad-blocking/" data-astro-cid-jo6i4kqk>DNS 去广告</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/per-app-network-control/" data-astro-cid-jo6i4kqk>分应用联网控制</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/best-ad-blocker-android/" data-astro-cid-jo6i4kqk>去广告软件怎么选</a> </li> </ul> </nav><nav class="ftr__col" aria-label="法务" data-astro-cid-jo6i4kqk> <h2 class="ftr__coltitle" data-astro-cid-jo6i4kqk>法务</h2> <ul data-astro-cid-jo6i4kqk> <li data-astro-cid-jo6i4kqk> <a href="/zh/legal/privacy-policy/" data-astro-cid-jo6i4kqk>隐私政策</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/legal/terms/" data-astro-cid-jo6i4kqk>用户协议</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/legal/third-party-sdk/" data-astro-cid-jo6i4kqk>第三方 SDK</a> </li><li data-astro-cid-jo6i4kqk> <a href="/zh/legal/membership/" data-astro-cid-jo6i4kqk>会员服务协议</a> </li> </ul> </nav><nav class="ftr__col" aria-label="公司" data-astro-cid-jo6i4kqk> <h2 class="ftr__coltitle" data-astro-cid-jo6i4kqk>公司</h2> <ul data-astro-cid-jo6i4kqk> <li data-astro-cid-jo6i4kqk> <a href="/zh/about/" data-astro-cid-jo6i4kqk>关于</a> </li> </ul> </nav> <div class="ftr__col" data-astro-cid-jo6i4kqk> <h2 class="ftr__coltitle" data-astro-cid-jo6i4kqk>联系</h2> <ul data-astro-cid-jo6i4kqk> <li data-astro-cid-jo6i4kqk> <a href="mailto:support@fenghongtech.cn" data-astro-cid-jo6i4kqk>support@fenghongtech.cn</a> </li> </ul> </div> </div> </div> <div class="divider-dots" data-astro-cid-jo6i4kqk></div> <p class="small muted ftr__products" data-astro-cid-jo6i4kqk> 北京烽鸿科技出品 ·  <a href="https://www.fenghongtech.cn/" data-astro-cid-jo6i4kqk>烽鸿科技</a> ·  <a href="https://clicktap.fenghongtech.cn/" data-astro-cid-jo6i4kqk>ClickTap</a> ·  <a href="https://familygm.fenghongtech.cn/" data-astro-cid-jo6i4kqk>FamilyGM</a> ·  <a href="https://wakeloop.fenghongtech.cn/" data-astro-cid-jo6i4kqk>戏精闹钟</a> </p> <div class="ftr__bottom" data-astro-cid-jo6i4kqk> <p class="small muted" data-astro-cid-jo6i4kqk>
+© 2026 北京烽鸿科技有限责任公司 · v1.0.3 </p> <div class="ftr__bottom-right" data-astro-cid-jo6i4kqk> <button class="crt-btn" type="button" id="crt-toggle" aria-pressed="false" data-label-on="扫描线效果已开" data-label-off="扫描线效果已关" data-astro-cid-avkchape> <span class="crt-btn__box" aria-hidden="true" data-astro-cid-avkchape></span> <span class="crt-btn__text" data-astro-cid-avkchape>扫描线</span> </button>  <script>
+  (function () {
+    var btn = document.getElementById('crt-toggle');
+    if (!btn) return;
+    var root = document.documentElement;
+
+    function sync() {
+      var on = root.getAttribute('data-crt') === 'on';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.title = on ? btn.dataset.labelOn : btn.dataset.labelOff;
+    }
+
+    sync();
+
+    btn.addEventListener('click', function () {
+      var on = root.getAttribute('data-crt') === 'on';
+      var next = on ? 'off' : 'on';
+      root.setAttribute('data-crt', next);
+      try {
+        localStorage.setItem('cd-crt', next);
+      } catch (e) {
+        /* 忽略：无法持久化也仍然切换当前页面 */
+      }
+      sync();
+    });
+  })();
+</script> </div> </div> <p class="small ftr__disclaimer muted" data-astro-cid-jo6i4kqk>ClearDeck 是独立项目。Android 是 Google LLC 的商标。</p> </div> </footer>  </body> </html>
